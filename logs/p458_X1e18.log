@@ -1,0 +1,6 @@
+cluster prevprime=7 members: 8=2^3 9=3^2  prod_q/p_k=0.857143
+cluster prevprime=23 members: 25=5^2 27=3^3  prod_q/p_k=0.652174
+cluster prevprime=113 members: 121=11^2 125=5^3  prod_q/p_k=0.486726
+cluster prevprime=2179 members: 2187=3^7 2197=13^3  prod_q/p_k=0.0178981
+cluster prevprime=32749 members: 32761=181^2 32768=2^15  prod_q/p_k=0.0110538
+X=1e+18: prime powers=50930439, gaps containing >=2 prime powers=5, max prod_q/p_k=0.857143 (cluster starting 8)

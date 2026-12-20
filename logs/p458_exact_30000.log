@@ -1,0 +1,1 @@
+checked all k with p_{k+1}<=30000 (3244 values of k); failures: []  max ratio lcm(1..p_{k+1}-1)/(p_k lcm(1..p_k)) = 0.8571428571428571
